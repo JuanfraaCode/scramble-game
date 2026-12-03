@@ -1,3 +1,9 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+# scramble-game
+=======
+>>>>>>> a32a733 (Carga inicial del Proyecto)
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -76,3 +82,7 @@ export default defineConfig([
 ])
 
 ```
+<<<<<<< HEAD
+=======
+>>>>>>> e3c2c92 (Carga inicial del Proyecto)
+>>>>>>> a32a733 (Carga inicial del Proyecto)
